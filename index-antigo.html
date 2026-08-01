@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kazuko Shin - Cardápio</title>
+
+    <style>
+        body{
+  font-family: Arial, sans-serif;
+
+  margin:0;
+  padding:40px 0;
+  color:#222;
+
+  /* CENTRALIZA O CARDÁPIO */
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+
+  /* IMAGEM FIXA */
+  background-image:url('base.png');
+  background-position:center top;
+  background-repeat:no-repeat;
+  background-size:contain;
+  background-attachment:fixed;
+
+  background-color:#f2f2f2;
+}
+
+
+        h1 {
+            text-align: center;
+            color: #c40000;
+            margin-bottom: 40px;
+        }
+
+        .section {
+            background: transparent;
+            box-shadow: none;
+            width: 100%;
+            max-width: 700px;
+            padding: 24px;
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            color: #c40000;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .item {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .item:last-child {
+            border-bottom: none;
+        }
+
+        .name {
+            font-weight: bold;
+        }
+
+        .desc {
+            font-size: 14px;
+            color: #666;
+            margin-top: 4px;
+        }
+
+        .combo-image {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 12px;
+            margin-top: 20px;
+            display: block;
+        }
+
+        .notice {
+            margin-top: 20px;
+            padding: 15px;
+            background: #fafafa;
+            border-left: 4px solid #c40000;
+            border-radius: 8px;
+            font-size: 14px;
+            color: #444;
+        }
+
+        .drink-box {
+            border: 1px solid #d9a0a0;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 500px;
+        }
+
+        .drink-box h3 {
+            margin-top: 0;
+            color: #c40000;
+        }
+
+        .drink-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .drink-item:last-child {
+            border-bottom: none;
+        }
+
+        .price {
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .combo {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+
+        .combo h3 {
+            margin-top: 0;
+            color: #c40000;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>KAZUKO SHIN - CARDÁPIO</h1>
+
+    <div class="section">
+        <h2>Otoshi (Entradas)</h2>
+
+        <div class="item">
+            <div>
+                <div class="name">Sunomono</div>
+                <div class="desc">Pepino agridoce com kani</div>
+            </div>
+            <div class="price">R$ 10,00</div>
+        </div>
+
+        <div class="item">
+            <div>
+                <div class="name">Negui</div>
+                <div class="desc">Picadinhos de peixes com cebolinha e gergelim</div>
+            </div>
+            <div class="price">R$ 36,00</div>
+        </div>
+
+        <div class="item">
+            <div>
+                <div class="name">Tataki de Salmão</div>
+                <div class="desc">Salmão, cebolinha, shoyu e gergelim</div>
+            </div>
+            <div class="price">R$ 41,00</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Haromaki (Rolinho Primavera) - 4 unidades</h2>
+
+        <div class="item">
+            <div class="name">Haromaki de Legumes</div>
+            <div class="price">R$ 17,00</div>
+        </div>
+
+        <div class="item">
+            <div class="name">Haromaki Frango com Catupiry</div>
+            <div class="price">R$ 21,00</div>
+        </div>
+
+        <div class="item">
+            <div class="name">Haromaki Ebi com Catupiry</div>
+            <div class="price">R$ 27,00</div>
+        </div>
+
+        <div class="item">
+            <div class="name">Haromaki Chocolate</div>
+            <div class="price">R$ 21,00</div>
+        </div>
+
+        <div class="item">
+            <div class="name">Haromaki Banana com Canela</div>
+            <div class="price">R$ 21,00</div>
+        </div>
+
+        <div class="item">
+            <div class="name">Haromaki Romeu e Julieta</div>
+            <div class="price">R$ 21,00</div>
+        </div>
+
+        <div class="item">
+            <div class="name">Haromaki Banana com Chocolate</div>
+            <div class="price">R$ 21,00</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Uramaki</h2>
+
+        <div class="item">
+            <div class="name">Salmão Skin (12)</div>
+            <div class="price">R$ 19,00</div>
+        </div>
+        <div class="item">
+            <div class="name">California (12)</div>
+            <div class="price">R$ 19,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Ebitem (12)</div>
+            <div class="price">R$ 26,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Tropical Maki (12)</div>
+            <div class="price">R$ 23,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Spicy Tuna (12)</div>
+            <div class="price">R$ 19,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Romeu e Julieta (12)</div>
+            <div class="price">R$ 19,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Filadelphia Roll (12)</div>
+            <div class="price">R$ 26,00</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Makimono</h2>
+
+        <div class="item">
+            <div class="name">Kani Maki (12)</div>
+            <div class="price">R$ 18,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Tekka Maki (12)</div>
+            <div class="price">R$ 18,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Salmão Maki (12)</div>
+            <div class="price">R$ 21,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Ebi Maki (12)</div>
+            <div class="price">R$ 22,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Filadelphia Roll (12)</div>
+            <div class="price">R$ 24,00</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Sashimi</h2>
+
+        <div class="item">
+            <div class="name">Dupla Dinâmica (16)</div>
+            <div class="price">R$ 60,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Especial (28)</div>
+            <div class="price">R$ 70,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Salmão Grelhado (16)</div>
+            <div class="price">R$ 65,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Salmão (12)</div>
+            <div class="price">R$ 55,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Peixe Branco (16)</div>
+            <div class="price">R$ 40,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Atum Grelhado (16)</div>
+            <div class="price">R$ 49,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Atum (12)</div>
+            <div class="price">R$ 40,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Polvo (12)</div>
+            <div class="price">R$ 42,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Rostuma (12)</div>
+            <div class="price">R$ 42,00</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Hots</h2>
+
+        <div class="item">
+            <div class="name">Hot Filadelfia (16)</div>
+            <div class="price">R$ 26,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Ebi Hot (16)</div>
+            <div class="price">R$ 28,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Crock Filadelphia (16)</div>
+            <div class="price">R$ 28,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Crock Ebi (16)</div>
+            <div class="price">R$ 30,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Furai Roll (16)</div>
+            <div class="price">R$ 36,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Especial Crock (16)</div>
+            <div class="price">R$ 40,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Kazu Temp Roll (16)</div>
+            <div class="price">R$ 40,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Filadelfia Haro (14)</div>
+            <div class="price">R$ 41,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Haro Hot (14)</div>
+            <div class="price">R$ 42,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Haro Hot Ebi (14)</div>
+            <div class="price">R$ 44,00</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Temaki</h2>
+
+        <div class="item">
+            <div class="name">Atum</div>
+            <div class="price">R$ 18,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Califórnia</div>
+            <div class="price">R$ 18,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Salmão Skin</div>
+            <div class="price">R$ 18,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Salmão</div>
+            <div class="price">R$ 22,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Filadélfia</div>
+            <div class="price">R$ 24,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Hot Filadélfia</div>
+            <div class="price">R$ 26,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Camarão</div>
+            <div class="price">R$ 27,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Crock Filadélfia</div>
+            <div class="price">R$ 26,00</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Yakisoba</h2>
+
+        <div class="item">
+            <div class="name">Legumes</div>
+            <div class="price">Pequeno: R$ 18,00</div>
+        </div>
+
+        <div class="item">
+            <div class="name">Camarão</div>
+            <div class="price">Grande: R$ 30,00</div>
+        </div>
+
+        <div class="item">
+            <div class="name">Misto</div>
+            <div class="price">Grande: R$ 35,00</div>
+        </div>
+
+        <div class="item">
+            <div class="name">Frango</div>
+            <div class="price">P: R$ 15,99 | G: R$ 24,00</div>
+        </div>
+
+        <div class="item">
+            <div class="name">Carne</div>
+            <div class="price">P: R$ 16,99 | G: R$ 26,99</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Jou</h2>
+
+        <div class="item">
+            <div class="name">Jou Roll (10)</div>
+            <div class="price">R$ 40,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Jou Filadelfia (10)</div>
+            <div class="price">R$ 40,00</div>
+        </div>
+        <div class="item">
+            <div class="name">Ebi Jou (10)</div>
+            <div class="price">R$ 42,00</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Combinados Executivos</h2>
+
+        <div class="combo">
+            <h3>01 - Sashimi (06 und) - R$ 39,90</h3>
+            <p>2 salmão, 2 atum e 2 peixe branco</p>
+        </div>
+
+        <div class="combo">
+            <h3>02 - Sushi (12 und) - R$ 42,99</h3>
+            <p>3 salmão, 3 peixe branco, 3 atum e 3 skin</p>
+        </div>
+
+        <div class="combo">
+            <h3>03 - Makimono (16 und) - R$ 42,99</h3>
+            <p>6 filadelphia roll, 6 hot filadelphia e 4 uramaki skin</p>
+        </div>
+
+
+    </div>
+    <div class="section">
+        <h2>Combinados Premium</h2>
+
+        <div class="combo">
+            <h3>11 - Jumbo (64 und) - R$ 135,90</h3>
+            <p>
+                16 sashimis (5 salmão, 4 kani, 4 atum grelhado, 3 peixe branco)
+            </p>
+            <p>
+                12 sushis (4 salmão, 2 atum, 2 peixe branco, 2 kani, 2 camarões)
+            </p>
+            <p>
+                12 california, 12 kani maki e 14 hot filadélfia
+            </p>
+        </div>
+
+        <div class="combo">
+            <h3>12 - Jumbo Kazu (87 und) - R$ 155,90</h3>
+            <p>
+                35 sashimis (10 salmão, 5 atum grelhado, 5 polvo,
+                5 atum, 5 peixe branco e 5 kani)
+            </p>
+            <p>
+                16 sushis (5 salmão, 3 camarões, 3 kani,
+                3 peixe branco e 2 polvo)
+            </p>
+            <p>
+                14 hot filadélfia e 12 skin
+            </p>
+        </div>
+
+        <div class="combo">
+            <h3>12 - Kazuko Mix (105 und) - R$ 210,00</h3>
+            <p>
+                35 sashimis (10 salmão, 5 atum grelhado,
+                5 polvo, 5 atum, 5 peixe branco e 5 kani)
+            </p>
+            <p>
+                16 sushis (5 salmão, 3 camarões, 3 kani,
+                3 peixe branco e 2 polvo)
+            </p>
+            <p>
+                14 hot filadélfia, 14 crock filadélfia,
+                12 salmão skin, 6 haro hot,
+                4 negui roll e 4 jou roll
+            </p>
+        </div>
+
+        <div class="notice">
+            <strong>Monte seu combinado:</strong><br>
+            Crie seu próprio combinado a partir de 4 peças —
+            R$ 4,00 por peça.<br>
+            Consulte disponibilidade.<br><br>
+
+            <strong>* Sashimi de salmão:</strong> R$ 5,00
+        </div>
+
+        <!-- TROQUE O SRC PELA SUA IMAGEM -->
+        <img src="ss.png" alt="Combinado Kazuko Shin" class="combo-image">
+    </div>
+
+
+    <div class="section">
+        <h2>Bebidas</h2>
+
+        <div class="drink-box">
+
+            <div class="drink-item">
+                <strong>Guaraná Antártica 1,5L</strong>
+                <span>R$ 12,00</span>
+            </div>
+
+            <div class="drink-item">
+                <strong>Guaravita</strong>
+                <span>R$ 3,00</span>
+            </div>
+
+            <div class="drink-item">
+                <strong>Coca-Cola 1,5L</strong>
+                <span>R$ 15,00</span>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>
