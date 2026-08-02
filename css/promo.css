@@ -27,7 +27,7 @@
 
 .fundo-ondas {
     background: #ec0201 url('../assets/promo/ondas-vermelho.png') repeat left top;
-    background-size: 41.4% auto;
+    background-size: 30.4% auto;
 }
 
 .fundo-preto {
@@ -97,9 +97,9 @@
 
 .a1 .sushi-hashi {
     position: absolute;
-    top: 6.3cqw;
-    right: 6.3cqw;
-    width: 44.8cqw;
+    top: 9.5cqw;
+    right: 5.1cqw;
+    width: 40.9cqw;
 }
 
 .a1 .hoje,
@@ -111,29 +111,24 @@
 }
 
 .a1 .hoje {
-    top: 30cqw;
-    left: 14.5cqw;
-    font-size: 25cqw;
+    top: 41.4cqw;
+    left: 14.2cqw;
+    font-size: 21.1cqw;
 }
 
 .a1 .edia {
-    top: 52.5cqw;
+    top: 57.2cqw;
     left: 13.5cqw;
-    font-size: 15.5cqw;
+    font-size: 13.1cqw;
 }
 
-.a1 .japa {
+/* lettering e prato vêm juntos, como na arte, para a cauda do "j" não cortar */
+.a1 .japa-prato {
     position: absolute;
-    top: 58.9cqw;
-    left: 9.4cqw;
-    width: 68.5cqw;
-}
-
-.a1 .prato {
-    position: absolute;
-    top: 98.5cqw;
+    top: 54.7cqw;
     left: 0;
-    width: 100cqw;
+    width: 99.8cqw;
+    z-index: 2;
 }
 
 .a1 .chamada {
@@ -142,7 +137,7 @@
     right: 6cqw;
     top: 155cqw;
     text-align: center;
-    font-size: 6.6cqw;
+    font-size: 7.6cqw;
     font-weight: 700;
     line-height: 1.45;
 }
@@ -165,27 +160,27 @@
 /* ---------- Artes 2 e 5: promoção do dia com 3 fotos ---------- */
 
 .a2 .p-titulo {
-    top: 26cqw;
+    top: 29.1cqw;
     color: #111;
-    font-size: 13cqw;
-    line-height: 1.15;
+    font-size: 15.3cqw;
+    line-height: 1.22;
 }
 
 .a2 .p-sub {
-    top: 60cqw;
+    top: 66.7cqw;
     font-size: 8cqw;
     font-weight: 500;
 }
 
 .a2 .fotos {
     position: absolute;
-    top: 74cqw;
+    top: 79.1cqw;
     left: 0;
     right: 0;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 0.7cqw;
-    height: 34cqw;
+    height: 33.2cqw;
 }
 
 .a2 .fotos img {
@@ -199,9 +194,9 @@
     position: absolute;
     left: 0;
     right: 0;
-    top: 109cqw;
+    top: 113.2cqw;
     background: #111;
-    padding: 4cqw 6cqw;
+    padding: 2.2cqw 6cqw;
     font-size: 6.2cqw;
     text-align: center;
     line-height: 1.55;
@@ -216,26 +211,27 @@
 
 .a2 .arroba {
     position: absolute;
-    right: 6cqw;
+    right: 13cqw;
     bottom: 5cqw;
-    font-size: 4.4cqw;
+    font-size: 5cqw;
     font-weight: 500;
 }
 
 .a2 .seta-esq,
 .a2 .seta-dir {
     position: absolute;
-    width: 12cqw;
 }
 
 .a2 .seta-esq {
-    top: 60cqw;
-    left: 7cqw;
+    top: 54.8cqw;
+    left: 6.3cqw;
+    width: 6cqw;
 }
 
 .a2 .seta-dir {
-    top: 112cqw;
-    right: 8cqw;
+    top: 104.8cqw;
+    right: 0.2cqw;
+    width: 19.9cqw;
 }
 
 /* ---------- Arte 3: fundo preto com forma vermelha ---------- */
@@ -253,6 +249,7 @@
 .a3 .t1,
 .a3 .t2 {
     position: absolute;
+    z-index: 2;                 /* o título fica sobre a forma vermelha */
     left: 0;
     right: 0;
     text-align: center;
@@ -264,43 +261,46 @@
 }
 
 .a3 .t1 {
-    top: 39.5cqw;
-    font-size: 18.5cqw;
+    top: 41.5cqw;
+    font-size: 17.8cqw;
 }
 
 .a3 .t2 {
-    top: 56.5cqw;
-    font-size: 15cqw;
+    top: 59cqw;
+    font-size: 18.5cqw;
 }
 
 .a3 .forma {
     position: absolute;
     left: 11.5cqw;
-    top: 69.3cqw;
+    top: 50.2cqw;
     width: 74.5cqw;
-    height: 55.1cqw;
+    height: 74.3cqw;
     background: #ee1c24;
     border-radius: 50%;
+    /* borda levemente rasgada, como o pincel da arte */
+    clip-path: polygon(50% 0%, 63% 2%, 74% 7%, 86% 15%, 95% 28%, 100% 44%, 98% 60%,
+        93% 74%, 83% 86%, 70% 95%, 55% 100%, 39% 97%, 25% 90%, 13% 79%, 5% 65%,
+        1% 49%, 4% 33%, 12% 19%, 24% 8%, 37% 2%);
 }
 
 .a3 .foto-circ {
     position: absolute;
-    width: 30cqw;
-    height: 30cqw;
     border-radius: 50%;
     object-fit: cover;
+    z-index: 1;
 }
 
-.a3 .c1 { left: 20.3cqw; top: 72.4cqw; }
-.a3 .c2 { left: 52.6cqw; top: 71.5cqw; }
-.a3 .c3 { left: 33.2cqw; top: 92.3cqw; }
+.a3 .c1 { left: 17.4cqw; top: 76.7cqw; width: 30.3cqw; height: 30.3cqw; }
+.a3 .c2 { left: 48.8cqw; top: 74.4cqw; width: 30.3cqw; height: 30.3cqw; }
+.a3 .c3 { left: 32.6cqw; top: 90.7cqw; width: 33.7cqw; height: 33.7cqw; }
 
 .a3 .p-itens {
-    top: 140cqw;
-    font-size: 4.6cqw;
+    top: 141.2cqw;
+    font-size: 4.3cqw;
     text-transform: uppercase;
     font-weight: 700;
-    line-height: 1.3;
+    line-height: 0.88;
     padding: 0 8cqw;
 }
 
@@ -308,8 +308,8 @@
     position: absolute;
     left: 14.8cqw;
     right: 15.2cqw;
-    top: 167.4cqw;
-    height: 23cqw;
+    top: 158.8cqw;
+    height: 34.7cqw;
     background: #ee1c24;
     display: flex;
     align-items: center;
@@ -318,7 +318,7 @@
 }
 
 .a3 .caixa-preco .pecas {
-    font-size: 4.6cqw;
+    font-size: 5.3cqw;
     font-weight: 700;
     text-transform: uppercase;
     font-style: italic;
@@ -327,7 +327,7 @@
 }
 
 .a3 .caixa-preco .valor {
-    font-size: 13cqw;
+    font-size: 15cqw;
     font-weight: 700;
     font-style: italic;
     line-height: 1;
@@ -336,23 +336,13 @@
 /* ---------- Artes 4, 6 e 7: foto de fundo ---------- */
 
 .fundo-foto {
-    background: #100e0d;
-}
-
-/* a foto entra como faixa central e se dissolve no escuro, como na arte */
-.fundo-foto::before {
-    content: "";
-    position: absolute;
-    inset: 27% 0 24%;
-    background: url('../assets/promo/fundo-crock.png') no-repeat center center;
+    background: #100e0d url('../assets/promo/fundo-crock.png') no-repeat center center;
     background-size: cover;
-    -webkit-mask-image: linear-gradient(to bottom, transparent, #000 20%, #000 80%, transparent);
-    mask-image: linear-gradient(to bottom, transparent, #000 20%, #000 80%, transparent);
 }
 
 .a4 .p-titulo {
     top: 5cqw;
-    font-size: 15cqw;
+    font-size: 13.4cqw;
     font-weight: 400;
     letter-spacing: 0.3cqw;
     text-shadow: 0 0.4cqw 1.2cqw rgba(0, 0, 0, .65);
@@ -367,7 +357,7 @@
     height: 8.8cqw;
     background: #f22630;
     color: #fff;
-    font-size: 5.6cqw;
+    font-size: 6.8cqw;
     font-weight: 500;
     letter-spacing: 0.9cqw;
     text-transform: uppercase;
@@ -378,9 +368,9 @@
 
 .a4 .pincelada {
     position: absolute;
-    left: 4cqw;
-    right: 4cqw;
-    top: 25cqw;
+    left: 7cqw;
+    right: 13cqw;
+    top: 23.1cqw;
     background: #0d0d0d;
     display: flex;
     align-items: center;
@@ -391,21 +381,30 @@
 }
 
 .a4 .pincelada.baixo {
-    top: 64cqw;
+    top: 68.9cqw;
+}
+
+/* nas artes 6 e 7 o título e a tarja "do dia" ficam mais baixos */
+.a4.t-baixo .p-titulo {
+    top: 8.8cqw;
+}
+
+.a4.t-baixo .do-dia {
+    top: 20.1cqw;
 }
 
 .a4 .pincelada .desc {
     flex: 1;
     text-align: center;
-    font-size: 4cqw;
     font-weight: 700;
     letter-spacing: 0.3cqw;
     text-transform: uppercase;
-    line-height: 1.4;
+    line-height: 1.25;
+    font-size: 3.6cqw;
 }
 
 .a4 .pincelada .valor {
-    font-size: 6.4cqw;
+    font-size: 5.5cqw;
     font-weight: 700;
     white-space: nowrap;
     border-left: 0.3cqw solid #fff;
@@ -414,17 +413,18 @@
 
 .a4 .yakisoba {
     position: absolute;
-    width: 46cqw;
-    height: 46cqw;
+    width: 40cqw;
+    height: 40cqw;
     border-radius: 50%;
     object-fit: cover;
-    left: 27cqw;
+    left: 30cqw;
     bottom: 8cqw;
     box-shadow: 0 1cqw 3cqw rgba(0, 0, 0, .55);
 }
 
 .a4 .rodape-branco {
-    height: 9.6cqw;
+    bottom: 3.8cqw;
+    height: 7.9cqw;
     padding: 0 5cqw;
 }
 
