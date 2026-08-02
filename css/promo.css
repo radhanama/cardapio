@@ -1,0 +1,478 @@
+/* Telas de promoção — recriam as artes em HTML.
+   As medidas usam cqw (percentual da largura da arte), então a peça inteira
+   escala junto com a tela, igual a uma imagem. */
+
+.tela {
+    container-type: inline-size;
+    position: relative;
+    width: calc(100% - 24px);
+    margin: 26px auto;
+    overflow: hidden;
+    box-shadow: 0 6px 26px rgba(0, 0, 0, .25);
+    color: #fff;
+    font-family: 'Oswald', 'Nimbus Sans Narrow', 'Arial Narrow', Arial, sans-serif;
+}
+
+.tela.vertical {
+    max-width: 480px;
+    aspect-ratio: 479 / 927;
+}
+
+.tela.quadrada {
+    max-width: 620px;
+    aspect-ratio: 1 / 1;
+}
+
+/* ---------- Fundos ---------- */
+
+.fundo-ondas {
+    background: #ec0201 url('../assets/promo/ondas-vermelho.png') repeat left top;
+    background-size: 41.4% auto;
+}
+
+.fundo-preto {
+    background:
+        radial-gradient(circle at 25% 20%, rgba(255, 255, 255, .06), transparent 45%),
+        radial-gradient(circle at 78% 72%, rgba(255, 255, 255, .05), transparent 40%),
+        #0b0b0b;
+}
+
+.fundo-foto {
+    background: #111 url('../assets/promo/fundo-crock.png') no-repeat center 58%;
+    background-size: 118% auto;
+}
+
+/* ---------- Tipografia das artes ---------- */
+
+.p-titulo,
+.p-sub,
+.p-preco,
+.p-itens,
+.p-rodape {
+    position: absolute;
+    left: 0;
+    right: 0;
+    text-align: center;
+    line-height: 1;
+}
+
+.p-titulo {
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: -0.1cqw;
+}
+
+.p-itens {
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+.p-preco {
+    font-weight: 700;
+}
+
+/* Rodapé branco com telefone (artes 1, 4, 6 e 7) */
+
+.rodape-branco {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #fff;
+    color: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.6cqw 5cqw;
+    font-size: 3.6cqw;
+    font-weight: 700;
+}
+
+.rodape-branco span:last-child {
+    font-size: 3cqw;
+    font-weight: 700;
+}
+
+/* ---------- Arte 1: "Hoje é dia de japa!" ---------- */
+
+.a1 .sushi-hashi {
+    position: absolute;
+    top: 6.3cqw;
+    right: 6.3cqw;
+    width: 44.8cqw;
+}
+
+.a1 .hoje,
+.a1 .edia {
+    position: absolute;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.4cqw;
+}
+
+.a1 .hoje {
+    top: 30cqw;
+    left: 14.5cqw;
+    font-size: 25cqw;
+}
+
+.a1 .edia {
+    top: 52.5cqw;
+    left: 13.5cqw;
+    font-size: 15.5cqw;
+}
+
+.a1 .japa {
+    position: absolute;
+    top: 58.9cqw;
+    left: 9.4cqw;
+    width: 68.5cqw;
+}
+
+.a1 .prato {
+    position: absolute;
+    top: 98.5cqw;
+    left: 0;
+    width: 100cqw;
+}
+
+.a1 .chamada {
+    position: absolute;
+    left: 6cqw;
+    right: 6cqw;
+    top: 155cqw;
+    text-align: center;
+    font-size: 6.6cqw;
+    font-weight: 700;
+    line-height: 1.45;
+}
+
+.a1 .rodape-branco {
+    bottom: 6.9cqw;
+    height: 7.9cqw;
+    padding: 0 5cqw;
+}
+
+.a1 .faixa-pe {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 6.9cqw;
+    background: #c40000;
+}
+
+/* ---------- Artes 2 e 5: promoção do dia com 3 fotos ---------- */
+
+.a2 .p-titulo {
+    top: 26cqw;
+    color: #111;
+    font-size: 13cqw;
+    line-height: 1.15;
+}
+
+.a2 .p-sub {
+    top: 60cqw;
+    font-size: 8cqw;
+    font-weight: 500;
+}
+
+.a2 .fotos {
+    position: absolute;
+    top: 74cqw;
+    left: 0;
+    right: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.7cqw;
+    height: 34cqw;
+}
+
+.a2 .fotos img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.a2 .tarja {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 109cqw;
+    background: #111;
+    padding: 4cqw 6cqw;
+    font-size: 6.2cqw;
+    text-align: center;
+    line-height: 1.55;
+    font-weight: 500;
+}
+
+.a2 .p-preco {
+    top: 152cqw;
+    color: #111;
+    font-size: 15cqw;
+}
+
+.a2 .arroba {
+    position: absolute;
+    right: 6cqw;
+    bottom: 5cqw;
+    font-size: 4.4cqw;
+    font-weight: 500;
+}
+
+.a2 .seta-esq,
+.a2 .seta-dir {
+    position: absolute;
+    width: 12cqw;
+}
+
+.a2 .seta-esq {
+    top: 60cqw;
+    left: 7cqw;
+}
+
+.a2 .seta-dir {
+    top: 112cqw;
+    right: 8cqw;
+}
+
+/* ---------- Arte 3: fundo preto com forma vermelha ---------- */
+
+.a3 .arroba-topo {
+    position: absolute;
+    top: 19.8cqw;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 4.6cqw;
+    font-weight: 500;
+}
+
+.a3 .t1,
+.a3 .t2 {
+    position: absolute;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 1;
+    letter-spacing: -0.2cqw;
+    text-shadow: 0.6cqw 0.6cqw 0 rgba(0, 0, 0, .6);
+}
+
+.a3 .t1 {
+    top: 39.5cqw;
+    font-size: 18.5cqw;
+}
+
+.a3 .t2 {
+    top: 56.5cqw;
+    font-size: 15cqw;
+}
+
+.a3 .forma {
+    position: absolute;
+    left: 11.5cqw;
+    top: 69.3cqw;
+    width: 74.5cqw;
+    height: 55.1cqw;
+    background: #ee1c24;
+    border-radius: 50%;
+}
+
+.a3 .foto-circ {
+    position: absolute;
+    width: 30cqw;
+    height: 30cqw;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.a3 .c1 { left: 20.3cqw; top: 72.4cqw; }
+.a3 .c2 { left: 52.6cqw; top: 71.5cqw; }
+.a3 .c3 { left: 33.2cqw; top: 92.3cqw; }
+
+.a3 .p-itens {
+    top: 140cqw;
+    font-size: 4.6cqw;
+    text-transform: uppercase;
+    font-weight: 700;
+    line-height: 1.3;
+    padding: 0 8cqw;
+}
+
+.a3 .caixa-preco {
+    position: absolute;
+    left: 14.8cqw;
+    right: 15.2cqw;
+    top: 167.4cqw;
+    height: 23cqw;
+    background: #ee1c24;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5cqw;
+}
+
+.a3 .caixa-preco .pecas {
+    font-size: 4.6cqw;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-style: italic;
+    line-height: 1.15;
+    text-align: right;
+}
+
+.a3 .caixa-preco .valor {
+    font-size: 13cqw;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1;
+}
+
+/* ---------- Artes 4, 6 e 7: foto de fundo ---------- */
+
+.fundo-foto {
+    background: #100e0d;
+}
+
+/* a foto entra como faixa central e se dissolve no escuro, como na arte */
+.fundo-foto::before {
+    content: "";
+    position: absolute;
+    inset: 27% 0 24%;
+    background: url('../assets/promo/fundo-crock.png') no-repeat center center;
+    background-size: cover;
+    -webkit-mask-image: linear-gradient(to bottom, transparent, #000 20%, #000 80%, transparent);
+    mask-image: linear-gradient(to bottom, transparent, #000 20%, #000 80%, transparent);
+}
+
+.a4 .p-titulo {
+    top: 5cqw;
+    font-size: 15cqw;
+    font-weight: 400;
+    letter-spacing: 0.3cqw;
+    text-shadow: 0 0.4cqw 1.2cqw rgba(0, 0, 0, .65);
+}
+
+.a4 .do-dia {
+    position: absolute;
+    top: 16.3cqw;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 34.4cqw;
+    height: 8.8cqw;
+    background: #f22630;
+    color: #fff;
+    font-size: 5.6cqw;
+    font-weight: 500;
+    letter-spacing: 0.9cqw;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.a4 .pincelada {
+    position: absolute;
+    left: 4cqw;
+    right: 4cqw;
+    top: 25cqw;
+    background: #0d0d0d;
+    display: flex;
+    align-items: center;
+    gap: 3cqw;
+    padding: 3cqw 5cqw;
+    clip-path: polygon(1.5% 16%, 6% 3%, 22% 11%, 41% 2%, 63% 9%, 82% 3%, 96% 13%,
+        100% 40%, 98% 73%, 92% 95%, 74% 87%, 55% 96%, 34% 89%, 16% 97%, 4% 85%, 0% 54%);
+}
+
+.a4 .pincelada.baixo {
+    top: 64cqw;
+}
+
+.a4 .pincelada .desc {
+    flex: 1;
+    text-align: center;
+    font-size: 4cqw;
+    font-weight: 700;
+    letter-spacing: 0.3cqw;
+    text-transform: uppercase;
+    line-height: 1.4;
+}
+
+.a4 .pincelada .valor {
+    font-size: 6.4cqw;
+    font-weight: 700;
+    white-space: nowrap;
+    border-left: 0.3cqw solid #fff;
+    padding-left: 3cqw;
+}
+
+.a4 .yakisoba {
+    position: absolute;
+    width: 46cqw;
+    height: 46cqw;
+    border-radius: 50%;
+    object-fit: cover;
+    left: 27cqw;
+    bottom: 8cqw;
+    box-shadow: 0 1cqw 3cqw rgba(0, 0, 0, .55);
+}
+
+.a4 .rodape-branco {
+    height: 9.6cqw;
+    padding: 0 5cqw;
+}
+
+/* ---------- Índice de promoções ---------- */
+
+.grade-promo-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 16px;
+    margin: 24px 30px 0;
+}
+
+.card-promo {
+    text-decoration: none;
+    color: #fff;
+    background: #ec0201;
+    border-radius: 4px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.card-promo:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, .3);
+}
+
+.card-promo img {
+    width: 100%;
+    height: 105px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-promo strong {
+    padding: 9px 12px 2px;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.card-promo small {
+    padding: 0 12px 10px;
+    font-size: 12px;
+    opacity: .9;
+}
+
+.card-promo b {
+    padding: 0 12px 12px;
+    font-size: 17px;
+}
