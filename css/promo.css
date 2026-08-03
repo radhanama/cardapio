@@ -10,7 +10,7 @@
     overflow: hidden;
     box-shadow: 0 6px 26px rgba(0, 0, 0, .25);
     color: #fff;
-    font-family: 'Oswald', 'Nimbus Sans Narrow', 'Arial Narrow', Arial, sans-serif;
+    font-family: 'Kazuko Cond', 'Noto Sans Condensed', 'Nimbus Sans Narrow', 'Arial Narrow', Arial, sans-serif;
 }
 
 .tela.vertical {
@@ -31,10 +31,9 @@
 }
 
 .fundo-preto {
-    background:
-        radial-gradient(circle at 25% 20%, rgba(255, 255, 255, .06), transparent 45%),
-        radial-gradient(circle at 78% 72%, rgba(255, 255, 255, .05), transparent 40%),
-        #0b0b0b;
+    /* textura granulada e kanji em marca d'água, desenhados */
+    background: #0b0b0b url('../assets/promo/fundo-noite.png') no-repeat center center;
+    background-size: cover;
 }
 
 .fundo-foto {
@@ -57,18 +56,18 @@
 }
 
 .p-titulo {
-    font-weight: 700;
+    font-weight: 800;
     text-transform: uppercase;
     letter-spacing: -0.1cqw;
 }
 
 .p-itens {
-    font-weight: 500;
+    font-weight: 600;
     line-height: 1.35;
 }
 
 .p-preco {
-    font-weight: 700;
+    font-weight: 800;
 }
 
 /* Rodapé branco com telefone (artes 1, 4, 6 e 7) */
@@ -84,13 +83,13 @@
     justify-content: space-between;
     align-items: center;
     padding: 1.6cqw 5cqw;
-    font-size: 3.6cqw;
-    font-weight: 700;
+    font-size: 4.3cqw;
+    font-weight: 800;
 }
 
 .rodape-branco span:last-child {
-    font-size: 3cqw;
-    font-weight: 700;
+    font-size: 3.6cqw;
+    font-weight: 800;
 }
 
 /* ---------- Arte 1: "Hoje é dia de japa!" ---------- */
@@ -105,21 +104,22 @@
 .a1 .hoje,
 .a1 .edia {
     position: absolute;
+    font-family: 'Kazuko Geo', 'Century Gothic', 'URW Gothic', sans-serif;
     font-weight: 700;
     line-height: 1;
     letter-spacing: -0.4cqw;
 }
 
 .a1 .hoje {
-    top: 41.4cqw;
+    top: 39.2cqw;
     left: 14.2cqw;
-    font-size: 21.1cqw;
+    font-size: 16.6cqw;
 }
 
 .a1 .edia {
-    top: 57.2cqw;
+    top: 56.5cqw;
     left: 13.5cqw;
-    font-size: 13.1cqw;
+    font-size: 15.1cqw;
 }
 
 /* lettering e prato vêm juntos, como na arte, para a cauda do "j" não cortar */
@@ -133,12 +133,13 @@
 
 .a1 .chamada {
     position: absolute;
+    font-family: 'Kazuko Geo', 'Century Gothic', 'URW Gothic', sans-serif;
     left: 6cqw;
     right: 6cqw;
-    top: 155cqw;
+    top: 154.5cqw;
     text-align: center;
-    font-size: 7.6cqw;
-    font-weight: 700;
+    font-size: 6.2cqw;
+    font-weight: 800;
     line-height: 1.45;
 }
 
@@ -160,16 +161,19 @@
 /* ---------- Artes 2 e 5: promoção do dia com 3 fotos ---------- */
 
 .a2 .p-titulo {
-    top: 29.1cqw;
+    font-family: 'Kazuko Geo', 'Century Gothic', 'URW Gothic', sans-serif;
+    font-weight: 700;
+    top: 26.9cqw;
     color: #111;
-    font-size: 15.3cqw;
-    line-height: 1.22;
+    font-size: 12.3cqw;
+    line-height: 1.51;
 }
 
 .a2 .p-sub {
-    top: 66.7cqw;
-    font-size: 8cqw;
-    font-weight: 500;
+    font-family: 'Kazuko Geo', 'Century Gothic', 'URW Gothic', sans-serif;
+    top: 64.9cqw;
+    font-size: 7.7cqw;
+    font-weight: 600;
 }
 
 .a2 .fotos {
@@ -192,6 +196,7 @@
 
 .a2 .tarja {
     position: absolute;
+    font-family: 'Kazuko Geo', 'Century Gothic', 'URW Gothic', sans-serif;
     left: 0;
     right: 0;
     top: 113.2cqw;
@@ -200,21 +205,24 @@
     font-size: 6.2cqw;
     text-align: center;
     line-height: 1.55;
-    font-weight: 500;
+    font-weight: 600;
 }
 
 .a2 .p-preco {
-    top: 152cqw;
+    font-family: 'Kazuko Geo', 'Century Gothic', 'URW Gothic', sans-serif;
+    font-weight: 700;
+    top: 154.1cqw;
     color: #111;
-    font-size: 15cqw;
+    font-size: 13.1cqw;
 }
 
 .a2 .arroba {
     position: absolute;
+    font-family: 'Kazuko Geo', 'Century Gothic', 'URW Gothic', sans-serif;
     right: 13cqw;
     bottom: 5cqw;
     font-size: 5cqw;
-    font-weight: 500;
+    font-weight: 600;
 }
 
 .a2 .seta-esq,
@@ -238,22 +246,25 @@
 
 .a3 .arroba-topo {
     position: absolute;
-    top: 19.8cqw;
+    top: 18.8cqw;
     left: 0;
     right: 0;
     text-align: center;
-    font-size: 4.6cqw;
-    font-weight: 500;
+    font-size: 4.4cqw;
+    font-weight: 600;
 }
 
 .a3 .t1,
 .a3 .t2 {
     position: absolute;
+    font-family: 'Kazuko Impacto', 'Arial Narrow', sans-serif;
+    -webkit-text-stroke: 0.35cqw #fff;
+    paint-order: stroke fill;
     z-index: 2;                 /* o título fica sobre a forma vermelha */
     left: 0;
     right: 0;
     text-align: center;
-    font-weight: 700;
+    font-weight: 800;
     text-transform: uppercase;
     line-height: 1;
     letter-spacing: -0.2cqw;
@@ -261,27 +272,22 @@
 }
 
 .a3 .t1 {
-    top: 41.5cqw;
-    font-size: 17.8cqw;
+    top: 41.3cqw;
+    font-size: 18cqw;
 }
 
 .a3 .t2 {
-    top: 59cqw;
-    font-size: 18.5cqw;
+    top: 54.9cqw;
+    font-size: 17.8cqw;
 }
 
-.a3 .forma {
+.a3 .pintura {
     position: absolute;
-    left: 11.5cqw;
-    top: 50.2cqw;
-    width: 74.5cqw;
-    height: 74.3cqw;
-    background: #ee1c24;
-    border-radius: 50%;
-    /* borda levemente rasgada, como o pincel da arte */
-    clip-path: polygon(50% 0%, 63% 2%, 74% 7%, 86% 15%, 95% 28%, 100% 44%, 98% 60%,
-        93% 74%, 83% 86%, 70% 95%, 55% 100%, 39% 97%, 25% 90%, 13% 79%, 5% 65%,
-        1% 49%, 4% 33%, 12% 19%, 24% 8%, 37% 2%);
+    left: 2.2cqw;             /* centro em 47.7 / 86.3 cqw, como na arte */
+    top: 41.2cqw;
+    width: 91cqw;
+    height: 90.2cqw;
+    overflow: visible;
 }
 
 .a3 .foto-circ {
@@ -291,15 +297,15 @@
     z-index: 1;
 }
 
-.a3 .c1 { left: 17.4cqw; top: 76.7cqw; width: 30.3cqw; height: 30.3cqw; }
-.a3 .c2 { left: 48.8cqw; top: 74.4cqw; width: 30.3cqw; height: 30.3cqw; }
-.a3 .c3 { left: 32.6cqw; top: 90.7cqw; width: 33.7cqw; height: 33.7cqw; }
+.a3 .c1 { left: 18.7cqw; top: 74.8cqw; width: 29.8cqw; height: 29.8cqw; }
+.a3 .c2 { left: 51.1cqw; top: 75.9cqw; width: 31.9cqw; height: 31.9cqw; }
+.a3 .c3 { left: 35.7cqw; top: 93.5cqw; width: 29.2cqw; height: 29.2cqw; }
 
 .a3 .p-itens {
-    top: 141.2cqw;
-    font-size: 4.3cqw;
+    top: 140.3cqw;
+    font-size: 4.1cqw;
     text-transform: uppercase;
-    font-weight: 700;
+    font-weight: 800;
     line-height: 0.88;
     padding: 0 8cqw;
 }
@@ -318,8 +324,8 @@
 }
 
 .a3 .caixa-preco .pecas {
-    font-size: 5.3cqw;
-    font-weight: 700;
+    font-size: 5.1cqw;
+    font-weight: 800;
     text-transform: uppercase;
     font-style: italic;
     line-height: 1.15;
@@ -327,8 +333,8 @@
 }
 
 .a3 .caixa-preco .valor {
-    font-size: 15cqw;
-    font-weight: 700;
+    font-size: 14.2cqw;
+    font-weight: 800;
     font-style: italic;
     line-height: 1;
 }
@@ -341,8 +347,10 @@
 }
 
 .a4 .p-titulo {
-    top: 5cqw;
-    font-size: 13.4cqw;
+    top: 3.7cqw;
+    font-family: 'Kazuko Caligrafia', 'Segoe Script', cursive;
+    transform: skewX(9deg);   /* a chancery é inclinada por desenho; aqui volta ao prumo */
+    font-size: 12.9cqw;
     font-weight: 400;
     letter-spacing: 0.3cqw;
     text-shadow: 0 0.4cqw 1.2cqw rgba(0, 0, 0, .65);
@@ -352,13 +360,14 @@
     position: absolute;
     top: 16.3cqw;
     left: 50%;
-    transform: translateX(-50%);
+    transform: translateX(-50%) skewX(9deg);
     width: 34.4cqw;
     height: 8.8cqw;
     background: #f22630;
     color: #fff;
-    font-size: 6.8cqw;
-    font-weight: 500;
+    font-family: 'Kazuko Caligrafia', 'Segoe Script', cursive;
+    font-size: 7.8cqw;
+    font-weight: 400;
     letter-spacing: 0.9cqw;
     text-transform: uppercase;
     display: flex;
@@ -366,58 +375,77 @@
     justify-content: center;
 }
 
-.a4 .pincelada {
-    position: absolute;
-    left: 7cqw;
-    right: 13cqw;
-    top: 23.1cqw;
-    background: #0d0d0d;
-    display: flex;
-    align-items: center;
-    gap: 3cqw;
-    padding: 3cqw 5cqw;
-    clip-path: polygon(1.5% 16%, 6% 3%, 22% 11%, 41% 2%, 63% 9%, 82% 3%, 96% 13%,
-        100% 40%, 98% 73%, 92% 95%, 74% 87%, 55% 96%, 34% 89%, 16% 97%, 4% 85%, 0% 54%);
-}
-
-.a4 .pincelada.baixo {
-    top: 68.9cqw;
-}
-
-/* nas artes 6 e 7 o título e a tarja "do dia" ficam mais baixos */
+/* a pincelada é a forma real recortada da arte; só o texto é nosso */
+/* nas artes 6 e 7 o título e a tarja "do dia" ficam mais abaixo */
 .a4.t-baixo .p-titulo {
-    top: 8.8cqw;
+    top: 7.5cqw;
 }
 
 .a4.t-baixo .do-dia {
     top: 20.1cqw;
 }
 
+.a4 .pincelada {
+    position: absolute;
+    left: 8.1cqw;
+    top: 24.4cqw;
+    width: 81cqw;
+    height: 19.9cqw;
+    background: url('../assets/promo/pincelada-topo.png') no-repeat center center;
+    background-size: 100% 100%;
+    display: grid;
+    grid-template-columns: 1.53fr 1fr;   /* divisor a 60% da pincelada, como na arte 4 */
+    align-items: center;
+    padding: 0 4cqw;
+}
+
+.a4 .pincelada.baixo {
+    left: 9.9cqw;
+    top: 66.8cqw;
+    width: 79.9cqw;
+    background-image: url('../assets/promo/pincelada-baixo.png');
+    grid-template-columns: 1fr 1fr;      /* nas artes 6 e 7 o divisor fica no meio */
+}
+
 .a4 .pincelada .desc {
-    flex: 1;
     text-align: center;
-    font-weight: 700;
+    font-weight: 800;
     letter-spacing: 0.3cqw;
     text-transform: uppercase;
-    line-height: 1.25;
+    line-height: 1.45;
     font-size: 3.6cqw;
+    white-space: nowrap;      /* as duas linhas vêm do <br>, não da quebra automática */
+}
+
+/* nas artes 6 e 7 a primeira linha é miúda com tracking e a segunda, grande */
+.a4 .pincelada .desc .l1 {
+    display: block;
+    font-size: 2.6cqw;
+    letter-spacing: 0.9cqw;
+    font-weight: 600;
+}
+
+.a4 .pincelada .desc .l2 {
+    display: block;
+    font-size: 4.7cqw;
+    letter-spacing: 0.1cqw;
 }
 
 .a4 .pincelada .valor {
-    font-size: 5.5cqw;
-    font-weight: 700;
+    font-size: 4.9cqw;
+    font-weight: 800;
     white-space: nowrap;
+    text-align: center;
     border-left: 0.3cqw solid #fff;
-    padding-left: 3cqw;
 }
 
 .a4 .yakisoba {
     position: absolute;
-    width: 40cqw;
-    height: 40cqw;
+    width: 48cqw;
+    height: 48cqw;
     border-radius: 50%;
     object-fit: cover;
-    left: 30cqw;
+    left: 26cqw;
     bottom: 8cqw;
     box-shadow: 0 1cqw 3cqw rgba(0, 0, 0, .55);
 }
@@ -427,6 +455,7 @@
     height: 7.9cqw;
     padding: 0 5cqw;
 }
+
 
 /* ---------- Índice de promoções ---------- */
 

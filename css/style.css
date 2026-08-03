@@ -1,3 +1,32 @@
+/* ---------- Tipografia do cardápio ----------
+   Sans condensada, no espírito das artes originais (títulos em caixa alta,
+   pesada nos destaques e regular nas descrições). Noto Sans Condensed, SIL OFL,
+   embutida no projeto para renderizar igual em qualquer aparelho. */
+
+@font-face {
+    font-family: 'Kazuko Cond';
+    src: url('../assets/fonts/NotoSans-Condensed.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Kazuko Cond';
+    src: url('../assets/fonts/NotoSans-CondensedSemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Kazuko Cond';
+    src: url('../assets/fonts/NotoSans-CondensedExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
     --vermelho: #c40000;
     --rosa-borda: #e08a8a;
@@ -10,12 +39,44 @@
 
 body {
     margin: 0;
-    font-family: 'Oswald', 'Nimbus Sans Narrow', 'Arial Narrow', Arial, sans-serif;
+    font-family: 'Kazuko Cond', 'Noto Sans Condensed', 'Nimbus Sans Narrow', 'Arial Narrow', Arial, sans-serif;
     color: var(--texto);
     background: #fff;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+}
+
+@font-face {
+    font-family: 'Kazuko Geo';
+    src: url('../assets/fonts/URWGothic-Book.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Kazuko Geo';
+    src: url('../assets/fonts/URWGothic-Demi.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Kazuko Impacto';
+    src: url('../assets/fonts/NotoSans-ExtraCondensedBlack.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Kazuko Caligrafia';
+    src: url('../assets/fonts/Z003-MediumItalic.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
 }
 
 /* ---------- Navegação ---------- */
@@ -36,7 +97,7 @@ body {
     color: #fff;
     text-decoration: none;
     font-size: 14px;
-    font-weight: 500;
+    font-weight: 600;
     letter-spacing: .5px;
     padding: 5px 14px;
     border-radius: 999px;
@@ -99,9 +160,10 @@ main {
     top: 5.2cqw;
     right: 9.6cqw;
     color: #fff;
-    font-weight: 600;
-    font-size: 5.3cqw;
-    letter-spacing: 0.55cqw;
+    font-family: 'Kazuko Geo', 'Century Gothic', sans-serif;
+    font-weight: 700;
+    font-size: 5.1cqw;
+    letter-spacing: 0.5cqw;
     text-transform: uppercase;
     line-height: 1;
 }
@@ -143,9 +205,9 @@ main {
 .titulo-secao {
     color: var(--vermelho);
     text-transform: uppercase;
-    font-weight: 600;
-    font-size: 18px;
-    letter-spacing: .5px;
+    font-weight: 800;
+    font-size: 19px;
+    letter-spacing: .4px;
     margin: 34px 44px 0;
 }
 
@@ -172,10 +234,10 @@ main {
 .bloco h2 {
     color: var(--vermelho);
     margin: 0 0 3px;
-    font-size: 16.5px;
-    letter-spacing: .5px;
+    font-size: 17px;
+    letter-spacing: .4px;
     text-transform: uppercase;
-    font-weight: 600;
+    font-weight: 800;
 }
 
 .bloco .descricao {
@@ -183,7 +245,7 @@ main {
     text-transform: uppercase;
     color: #222;
     margin: 0 0 10px;
-    font-weight: 300;
+    font-weight: 400;
 }
 
 .bloco.sem-foto {
@@ -206,7 +268,7 @@ main {
     display: block;
     font-size: 12px;
     color: #333;
-    font-weight: 300;
+    font-weight: 400;
 }
 
 .linha .p {
@@ -236,7 +298,7 @@ main {
 .yaki-cabecalho {
     font-size: 11px;
     color: #555;
-    font-weight: 300;
+    font-weight: 400;
     letter-spacing: .5px;
 }
 
@@ -258,14 +320,14 @@ main {
 
 .combo-arte h3 {
     margin: 0 0 3px;
-    font-size: 15px;
-    font-weight: 700;
+    font-size: 15.5px;
+    font-weight: 800;
     letter-spacing: .3px;
 }
 
 .combo-arte p {
     margin: 2px 0;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.45;
 }
 
@@ -296,7 +358,7 @@ main {
     padding-top: 14px;
     font-size: 11.5px;
     text-transform: uppercase;
-    font-weight: 700;
+    font-weight: 800;
     color: var(--vermelho);
     letter-spacing: .3px;
 }
@@ -339,7 +401,7 @@ main {
     padding: 2px 12px 2px 8px;
     font-size: 11px;
     font-style: italic;
-    font-weight: 700;
+    font-weight: 800;
     letter-spacing: 1px;
     clip-path: polygon(0 0, 100% 0, 88% 100%, 0 100%);
 }
@@ -398,7 +460,7 @@ main {
     font-size: 11px;
     text-transform: uppercase;
     color: #444;
-    font-weight: 300;
+    font-weight: 400;
 }
 
 /* ---------- Promoções ---------- */
